@@ -1,0 +1,6 @@
+{
+  "name": "Pomo Timer",
+  "description": "Immersive and premium Pomodoro Timer designed for maximum focus. Features deep dark aesthetics, fluid transition animations, full-screen immersive view on timer start, and automatic hover overlay reveals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
